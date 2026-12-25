@@ -1,4 +1,4 @@
-﻿# Databricks notebook source
+# Databricks notebook source
 # MAGIC %md
 # MAGIC vol7_b2_RCE-03 benign probe notebook (owned canary test).
 import os, json, subprocess
